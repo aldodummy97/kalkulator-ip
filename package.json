@@ -1,0 +1,12 @@
+{
+  "name": "velastra-ips-vps",
+  "version": "1.0.0",
+  "description": "Velastra Kalkulator IPS hosted on VPS with Coolify",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
